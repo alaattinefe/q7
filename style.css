@@ -1,0 +1,114 @@
+/* Genel Stil Ayarları */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; /* Açık Gri Arkaplan */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Başlık Alanı Stili */
+header {
+    background-color: #004d99; /* Koyu Mavi */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+/* Kartların Kapsayıcısı (Flexbox ile hizalama) */
+.player-container {
+    display: flex; /* Kartları yan yana dizer */
+    flex-wrap: wrap; /* Gerekirse alt satıra geçmesini sağlar */
+    justify-content: center; /* Ortalar */
+    gap: 25px; /* Kartlar arasındaki boşluk */
+    padding: 40px 20px;
+}
+
+/* Tek Bir Futbolcu Kartı Stili */
+.player-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Hafif gölge */
+    padding: 20px;
+    width: 220px; /* Sabit Genişlik */
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Mouse ile üzerine gelince büyütme efekti */
+.player-card:hover {
+    transform: translateY(-10px);
+}
+
+.player-card h2 {
+    font-size: 1.4em;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* Resim Stili */
+.player-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Resmi kutuya sığdırır */
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 3px solid transparent; /* Sınır rengini alttaki renklerle değiştireceğiz */
+}
+
+/* Bilgi Kutusu Stili */
+.info-box {
+    text-align: left;
+    margin-top: 15px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.info-box p {
+    margin: 5px 0;
+    font-size: 0.95em;
+}
+
+.info-box span {
+    font-weight: bold;
+    color: #555;
+}
+
+/* Kartlara Özgü Renklendirme (Tema Renkleri) */
+
+/* Messi - Arjantin Teması */
+.messi { background-color: #fcfcfc; border: 2px solid #6c757d; }
+.messi h2 { color: #007bff; }
+.messi .player-img { border-color: #007bff; }
+
+/* Ronaldo - Portekiz/Kırmızı Teması */
+.ronaldo { background-color: #fff0f0; border: 2px solid #dc3545; }
+.ronaldo h2 { color: #dc3545; }
+.ronaldo .player-img { border-color: #dc3545; }
+
+/* Neymar - Brezilya Teması */
+.neymar { background-color: #fafff0; border: 2px solid #28a745; }
+.neymar h2 { color: #28a745; }
+.neymar .player-img { border-color: #28a745; }
+
+/* Quaresma - Mor/Mavi Teması */
+.quaresma { background-color: #f7f7ff; border: 2px solid #6f42c1; }
+.quaresma h2 { color: #6f42c1; }
+.quaresma .player-img { border-color: #6f42c1; }
+
+/* Alt Bilgi Stili */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+    margin-top: 30px;
+}
